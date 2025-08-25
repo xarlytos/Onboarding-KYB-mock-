@@ -13,12 +13,10 @@ export const App: React.FC = () => {
   const { i18n } = useTranslation();
 
   useEffect(() => {
-    // Start MSW in development
-    if (import.meta.env.DEV) {
-      worker.start({
-        onUnhandledRequest: 'bypass',
-      }).catch(console.error);
-    }
+    // Start MSW in development AND production for demo
+    worker.start({
+      onUnhandledRequest: 'bypass',
+    }).catch(console.error);
   }, []);
 
   const toggleLanguage = () => {
