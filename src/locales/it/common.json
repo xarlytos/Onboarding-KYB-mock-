@@ -1,0 +1,209 @@
+{
+  "common": {
+    "save": "Salva",
+    "cancel": "Annulla",
+    "submit": "Invia",
+    "loading": "Caricamento...",
+    "error": "Errore",
+    "success": "Successo",
+    "warning": "Avviso",
+    "next": "Avanti",
+    "back": "Indietro",
+    "continue": "Continua",
+    "autoSaving": "Salvataggio automatico...",
+    "savedAt": "Salvato alle {{time}}",
+    "saving": "Salvataggio...",
+    "saved": "Salvato!",
+    "saveFailed": "Salvataggio fallito",
+    "saveAndContinueLater": "Salva e continua più tardi",
+    "continueApplication": "Continua domanda",
+    "startFresh": "Ricomincia",
+    "resumeSession": "Riprendi da dove hai lasciato",
+    "sessionPausedAt": "Hai messo in pausa la tua domanda il {{date}} alle {{time}}",
+    "resumeDescription": "Il tuo progresso è stato salvato. Puoi continuare da dove hai lasciato o iniziare una nuova domanda.",
+    "close": "Chiudi",
+    "open": "Apri",
+    "edit": "Modifica",
+    "delete": "Elimina",
+    "remove": "Rimuovi",
+    "add": "Aggiungi",
+    "upload": "Carica",
+    "download": "Scarica",
+    "search": "Cerca",
+    "filter": "Filtra",
+    "sort": "Ordina",
+    "clear": "Cancella",
+    "reset": "Ripristina",
+    "confirm": "Conferma",
+    "yes": "Sì",
+    "no": "No",
+    "optional": "Opzionale",
+    "required": "Obbligatorio",
+    "select": "Seleziona",
+    "selectAll": "Seleziona tutto",
+    "unselectAll": "Deseleziona tutto"
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "settings": "Impostazioni",
+    "help": "Aiuto",
+    "profile": "Profilo",
+    "logout": "Esci",
+    "menu": "Menu"
+  },
+  "kyb": {
+    "title": "Verifica Aziendale (KYB)",
+    "description": "Processo di verifica Know Your Business",
+    "company": {
+      "title": "Informazioni Aziendali",
+      "description": "Fornisci i dettagli di base della tua azienda",
+      "name": "Nome dell'azienda",
+      "taxId": "Codice fiscale",
+      "country": "Paese",
+      "address": "Indirizzo",
+      "industry": "Settore",
+      "foundedYear": "Anno di fondazione",
+      "employees": "Numero di dipendenti",
+      "website": "Sito web"
+    },
+    "representatives": {
+      "title": "Rappresentanti Aziendali",
+      "description": "Aggiungi persone autorizzate e informazioni di proprietà",
+      "fullName": "Nome completo",
+      "idType": "Tipo di documento",
+      "idNumber": "Numero documento",
+      "role": "Ruolo",
+      "ownership": "Percentuale di proprietà",
+      "add": "Aggiungi rappresentante",
+      "remove": "Rimuovi rappresentante"
+    },
+    "documents": {
+      "title": "Documenti",
+      "description": "Carica i documenti richiesti per la verifica",
+      "upload": "Carica documento",
+      "types": {
+        "incorporation": "Certificato di costituzione",
+        "taxCertificate": "Certificato fiscale",
+        "bankStatement": "Estratto bancario",
+        "proofOfAddress": "Prova di indirizzo",
+        "authorisation": "Lettera di autorizzazione",
+        "other": "Altro"
+      },
+      "noDocuments": "Nessun documento caricato",
+      "processing": "Elaborazione...",
+      "verified": "Verificato",
+      "failed": "Verifica fallita"
+    },
+    "status": {
+      "draft": "Bozza",
+      "submitted": "Inviato",
+      "underReview": "In revisione",
+      "approved": "Approvato",
+      "rejected": "Rifiutato",
+      "moreInfoRequired": "Servono più informazioni"
+    },
+    "steps": {
+      "company": "Azienda",
+      "representatives": "Rappresentanti",
+      "documents": "Documenti",
+      "review": "Revisione",
+      "submit": "Invia"
+    }
+  },
+  "notifications": {
+    "title": "Notifiche",
+    "description": "Ricevi aggiornamenti sui cambi di stato",
+    "enabled": "Abilitate",
+    "disabled": "Disabilitate",
+    "blocked": "Bloccate",
+    "pending": "In attesa",
+    "toggle": "Attiva/disattiva notifiche",
+    "blockedMessage": "Le notifiche sono bloccate. Abilitale nelle impostazioni del browser per ricevere aggiornamenti di stato.",
+    "enabledFeatures": "Riceverai notifiche per:",
+    "statusUpdates": "Cambi di stato della domanda",
+    "documentProcessing": "Risultati elaborazione documenti",
+    "autoSave": "Conferme salvataggio automatico"
+  },
+  "onboarding": {
+    "skip": "Salta",
+    "back": "Indietro",
+    "next": "Avanti",
+    "getStarted": "Inizia",
+    "welcome": {
+      "title": "Benvenuto nell'onboarding KYB",
+      "subtitle": "Pronto a verificare la tua azienda?",
+      "description": "Questa procedura guidata ti accompagnerà attraverso il processo Know Your Business (KYB). Raccoglieremo informazioni sulla tua azienda, rappresentanti e documenti richiesti.",
+      "content": "Questo processo di verifica aziendale ti aiuterà a raccogliere tutte le informazioni necessarie in modo strutturato."
+    },
+    "process": {
+      "title": "Il processo",
+      "subtitle": "Quello di cui avrai bisogno:",
+      "description": "Comprendi quali informazioni dovrai fornire",
+      "company": "Informazioni aziendali",
+      "companyDesc": "Nome azienda, codice fiscale, indirizzo e paese",
+      "representatives": "Rappresentanti",
+      "representativesDesc": "Dettagli dei rappresentanti aziendali autorizzati",
+      "documents": "Documenti",
+      "documentsDesc": "Registrazione commerciale, documenti fiscali e identificazione"
+    },
+    "features": {
+      "title": "Funzionalità utili",
+      "subtitle": "Abbiamo pensato a tutto:",
+      "description": "Funzionalità per migliorare la tua esperienza",
+      "autoSave": "Salvataggio automatico",
+      "autoSaveDesc": "Il tuo progresso viene salvato automaticamente ogni pochi secondi",
+      "notifications": "Notifiche",
+      "notificationsDesc": "Ricevi aggiornamenti sullo stato della tua domanda (opzionale)",
+      "resume": "Riprendi più tardi",
+      "resumeDesc": "Inizia su un dispositivo e continua su un altro"
+    }
+  },
+  "accessibility": {
+    "skipToMain": "Salta al contenuto principale",
+    "skipToNavigation": "Salta alla navigazione",
+    "closeModal": "Chiudi finestra di dialogo",
+    "openMenu": "Apri menu",
+    "closeMenu": "Chiudi menu",
+    "loading": "Caricamento in corso",
+    "sortAscending": "Ordina crescente",
+    "sortDescending": "Ordina decrescente",
+    "searchResults": "{{count}} risultato/i trovato/i",
+    "pageNavigation": "Navigazione pagina",
+    "currentPage": "Pagina corrente",
+    "goToPage": "Vai alla pagina {{page}}",
+    "previousPage": "Pagina precedente",
+    "nextPage": "Pagina successiva",
+    "itemsPerPage": "Elementi per pagina"
+  },
+  "errors": {
+    "required": "Questo campo è obbligatorio",
+    "invalidEmail": "Indirizzo email non valido",
+    "invalidUrl": "URL non valido",
+    "minLength": "Deve contenere almeno {{min}} caratteri",
+    "maxLength": "Non può superare {{max}} caratteri",
+    "invalidFormat": "Formato non valido",
+    "fileRequired": "È richiesto un file",
+    "fileTooLarge": "File troppo grande (max {{max}}MB)",
+    "invalidFileType": "Tipo di file non supportato",
+    "uploadFailed": "Caricamento file fallito",
+    "networkError": "Errore di rete. Riprova.",
+    "serverError": "Errore del server. Riprova più tardi.",
+    "validationFailed": "Validazione fallita. Controlla i tuoi dati.",
+    "sessionExpired": "Sessione scaduta. Accedi di nuovo."
+  },
+  "formatting": {
+    "currency": "€{{amount}}",
+    "percentage": "{{value}}%",
+    "fileSize": "{{size}} {{unit}}",
+    "date": {
+      "short": "{{day}}/{{month}}/{{year}}",
+      "long": "{{day}} {{month}} {{year}}",
+      "withTime": "{{day}}/{{month}}/{{year}} alle {{time}}"
+    },
+    "time": {
+      "short": "{{hour}}:{{minute}}",
+      "long": "{{hour}}:{{minute}}:{{second}}"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "navigation": {
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "continue": "Continue",
+    "finish": "Finish"
+  },
+  "auth": {
+    "title": "KYB Portal Access",
+    "subtitle": "Enter your email to begin the verification process",
+    "email": "Email",
+    "emailPlaceholder": "you@company.com",
+    "otp": "Verification Code",
+    "otpPlaceholder": "123456",
+    "sendOtp": "Send Code",
+    "login": "Sign In",
+    "loginError": "Login error. Please try again.",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Invalid email",
+    "otpRequired": "Verification code is required"
+  },
+  "kyb": {
+    "title": "Business Verification (KYB)",
+    "subtitle": "Complete the required information to verify your business",
+    "steps": {
+      "company": "Company Information",
+      "representatives": "Legal Representatives",
+      "documents": "Documentation"
+    },
+    "company": {
+      "title": "Company Information",
+      "description": "Provide your company's basic information",
+      "name": "Company Name",
+      "namePlaceholder": "My Company Ltd.",
+      "taxId": "Tax ID",
+    "taxIdPlaceholder": "B12345678, 12345678Z or X1234567L",
+      "country": "Country",
+      "countryPlaceholder": "Select country",
+      "address": "Registered Address",
+      "addressPlaceholder": "Street, number, postal code, city"
+    },
+    "representatives": {
+      "title": "Legal Representatives",
+      "description": "Add the legal representatives of the company",
+      "addRepresentative": "Add Representative",
+      "fullName": "Full Name",
+      "idType": "ID Type",
+      "idNumber": "ID Number",
+      "role": "Role",
+      "ownership": "% Ownership",
+      "actions": "Actions",
+      "remove": "Remove",
+      "noRepresentatives": "No representatives added",
+      "ownershipTotal": "Total ownership: {{total}}%",
+      "ownershipExceeded": "Total ownership cannot exceed 100%"
+    },
+    "documents": {
+      "title": "Required Documentation",
+      "description": "Upload the necessary documents for verification",
+      "dropzone": "Drag files here or click to select",
+      "supportedFormats": "Supported formats: PDF, JPG, PNG (max. 10MB)",
+      "uploading": "Uploading...",
+      "processing": "Processing...",
+      "completed": "Completed",
+      "retry": "Retry",
+      "remove": "Remove",
+      "fileName": "File name",
+      "fileSize": "Size",
+      "fileHash": "SHA-256 Hash",
+      "documentType": "Document Type",
+      "noDocuments": "No documents uploaded"
+    },
+    "status": {
+      "title": "Verification Status",
+      "pending": "Verification in Progress",
+      "pendingDescription": "Your request is being reviewed by our team",
+      "approved": "Verification Approved",
+      "approvedDescription": "Your business has been successfully verified",
+      "rejected": "Verification Rejected",
+      "rejectedDescription": "Your request could not be approved",
+      "needsMoreInfo": "Additional Information Required",
+      "needsMoreInfoDescription": "We need additional information to complete the verification",
+      "estimatedCompletion": "Estimated completion time",
+      "timeline": "Timeline",
+      "refreshStatus": "Refresh Status",
+      "provideMoreInfo": "Provide Information",
+      "events": {
+        "submitted": "Request submitted",
+        "processing": "Documents under review",
+        "approved": "Verification completed successfully",
+        "rejected": "Verification was not successful",
+        "needs_more_info": "Additional information required"
+      }
+    },
+    "result": {
+      "title": "Verification Result",
+      "approved": {
+        "title": "Verification Successful!",
+        "description": "Your business has been verified and you can proceed with the next steps."
+      },
+      "rejected": {
+        "title": "Verification Not Successful",
+        "description": "Unfortunately, we could not verify your business at this time."
+      },
+      "needsMoreInfo": {
+        "title": "Additional Information Required",
+        "description": "We need additional information to complete the verification."
+      },
+      "actions": {
+        "print": "Print Receipt",
+        "download": "Download Receipt",
+        "restart": "Start New Verification",
+        "backToStatus": "View Status"
+      }
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Information",
+    "required": "Required",
+    "optional": "Optional",
+    "yes": "Yes",
+    "no": "No",
+    "confirm": "Confirm",
+    "discard": "Discard",
+    "savedAt": "Saved at {{time}}",
+    "autoSaving": "Auto-saving...",
+    "unsavedChanges": "You have unsaved changes. Are you sure you want to leave?",
+    "fileUpload": {
+      "dragAndDrop": "Drag files here",
+      "clickToSelect": "or click to select",
+      "invalidFileType": "Invalid file type",
+      "fileTooLarge": "File too large",
+      "uploadFailed": "File upload failed",
+      "uploadSuccess": "File uploaded successfully"
+    }
+  },
+  "theme": {
+    "toggleTheme": "Toggle theme",
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode"
+  }
+}

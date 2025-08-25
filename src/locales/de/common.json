@@ -1,0 +1,209 @@
+{
+  "common": {
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "submit": "Senden",
+    "loading": "Wird geladen...",
+    "error": "Fehler",
+    "success": "Erfolgreich",
+    "warning": "Warnung",
+    "next": "Weiter",
+    "back": "Zurück",
+    "continue": "Fortfahren",
+    "autoSaving": "Automatisches Speichern...",
+    "savedAt": "Gespeichert um {{time}}",
+    "saving": "Speichern...",
+    "saved": "Gespeichert!",
+    "saveFailed": "Speichern fehlgeschlagen",
+    "saveAndContinueLater": "Speichern und später fortfahren",
+    "continueApplication": "Antrag fortsetzen",
+    "startFresh": "Neu beginnen",
+    "resumeSession": "Dort weitermachen, wo Sie aufgehört haben",
+    "sessionPausedAt": "Sie haben Ihren Antrag am {{date}} um {{time}} pausiert",
+    "resumeDescription": "Ihr Fortschritt wurde gespeichert. Sie können dort weitermachen, wo Sie aufgehört haben, oder einen neuen Antrag beginnen.",
+    "close": "Schließen",
+    "open": "Öffnen",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "remove": "Entfernen",
+    "add": "Hinzufügen",
+    "upload": "Hochladen",
+    "download": "Herunterladen",
+    "search": "Suchen",
+    "filter": "Filtern",
+    "sort": "Sortieren",
+    "clear": "Löschen",
+    "reset": "Zurücksetzen",
+    "confirm": "Bestätigen",
+    "yes": "Ja",
+    "no": "Nein",
+    "optional": "Optional",
+    "required": "Erforderlich",
+    "select": "Auswählen",
+    "selectAll": "Alle auswählen",
+    "unselectAll": "Alle abwählen"
+  },
+  "navigation": {
+    "home": "Startseite",
+    "dashboard": "Dashboard",
+    "settings": "Einstellungen",
+    "help": "Hilfe",
+    "profile": "Profil",
+    "logout": "Abmelden",
+    "menu": "Menü"
+  },
+  "kyb": {
+    "title": "Unternehmensverifizierung (KYB)",
+    "description": "Know Your Business Verifizierungsprozess",
+    "company": {
+      "title": "Unternehmensinformationen",
+      "description": "Geben Sie grundlegende Details zu Ihrem Unternehmen an",
+      "name": "Unternehmensname",
+      "taxId": "Steuer-ID",
+      "country": "Land",
+      "address": "Adresse",
+      "industry": "Branche",
+      "foundedYear": "Gründungsjahr",
+      "employees": "Anzahl Mitarbeiter",
+      "website": "Website"
+    },
+    "representatives": {
+      "title": "Unternehmensvertreter",
+      "description": "Autorisierte Personen und Eigentümerinformationen hinzufügen",
+      "fullName": "Vollständiger Name",
+      "idType": "Ausweistyp",
+      "idNumber": "Ausweisnummer",
+      "role": "Rolle",
+      "ownership": "Eigentumsanteil",
+      "add": "Vertreter hinzufügen",
+      "remove": "Vertreter entfernen"
+    },
+    "documents": {
+      "title": "Dokumente",
+      "description": "Erforderliche Dokumente für die Verifizierung hochladen",
+      "upload": "Dokument hochladen",
+      "types": {
+        "incorporation": "Gründungsurkunde",
+        "taxCertificate": "Steuerbescheinigung",
+        "bankStatement": "Kontoauszug",
+        "proofOfAddress": "Adressnachweis",
+        "authorisation": "Vollmacht",
+        "other": "Andere"
+      },
+      "noDocuments": "Keine Dokumente hochgeladen",
+      "processing": "Wird verarbeitet...",
+      "verified": "Verifiziert",
+      "failed": "Verifizierung fehlgeschlagen"
+    },
+    "status": {
+      "draft": "Entwurf",
+      "submitted": "Eingereicht",
+      "underReview": "Wird überprüft",
+      "approved": "Genehmigt",
+      "rejected": "Abgelehnt",
+      "moreInfoRequired": "Weitere Informationen erforderlich"
+    },
+    "steps": {
+      "company": "Unternehmen",
+      "representatives": "Vertreter",
+      "documents": "Dokumente",
+      "review": "Überprüfung",
+      "submit": "Senden"
+    }
+  },
+  "notifications": {
+    "title": "Benachrichtigungen",
+    "description": "Erhalten Sie Updates über Statusänderungen",
+    "enabled": "Aktiviert",
+    "disabled": "Deaktiviert",
+    "blocked": "Blockiert",
+    "pending": "Ausstehend",
+    "toggle": "Benachrichtigungen umschalten",
+    "blockedMessage": "Benachrichtigungen sind blockiert. Aktivieren Sie sie in Ihren Browser-Einstellungen, um Status-Updates zu erhalten.",
+    "enabledFeatures": "Sie erhalten Benachrichtigungen für:",
+    "statusUpdates": "Änderungen des Antragsstatus",
+    "documentProcessing": "Ergebnisse der Dokumentenverarbeitung",
+    "autoSave": "Automatische Speicherbestätigungen"
+  },
+  "onboarding": {
+    "skip": "Überspringen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "getStarted": "Loslegen",
+    "welcome": {
+      "title": "Willkommen beim KYB-Onboarding",
+      "subtitle": "Bereit, Ihr Unternehmen zu verifizieren?",
+      "description": "Dieser Assistent führt Sie durch den Know Your Business (KYB) Prozess. Wir sammeln Informationen über Ihr Unternehmen, Vertreter und erforderliche Dokumente.",
+      "content": "Dieser Unternehmensverifizierungsprozess hilft Ihnen dabei, alle notwendigen Informationen strukturiert zu sammeln."
+    },
+    "process": {
+      "title": "Der Prozess",
+      "subtitle": "Was Sie benötigen:",
+      "description": "Verstehen Sie, welche Informationen Sie bereitstellen müssen",
+      "company": "Unternehmensinformationen",
+      "companyDesc": "Unternehmensname, Steuer-ID, Adresse und Land",
+      "representatives": "Vertreter",
+      "representativesDesc": "Details der autorisierten Unternehmensvertreter",
+      "documents": "Dokumente",
+      "documentsDesc": "Handelsregister, Steuerdokumente und Identifikation"
+    },
+    "features": {
+      "title": "Nützliche Funktionen",
+      "subtitle": "Wir haben alles abgedeckt:",
+      "description": "Funktionen zur Verbesserung Ihrer Erfahrung",
+      "autoSave": "Automatisches Speichern",
+      "autoSaveDesc": "Ihr Fortschritt wird automatisch alle paar Sekunden gespeichert",
+      "notifications": "Benachrichtigungen",
+      "notificationsDesc": "Erhalten Sie Updates zum Status Ihres Antrags (optional)",
+      "resume": "Später fortsetzen",
+      "resumeDesc": "Beginnen Sie auf einem Gerät und setzen Sie auf einem anderen fort"
+    }
+  },
+  "accessibility": {
+    "skipToMain": "Zum Hauptinhalt springen",
+    "skipToNavigation": "Zur Navigation springen",
+    "closeModal": "Dialog schließen",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "loading": "Wird geladen",
+    "sortAscending": "Aufsteigend sortieren",
+    "sortDescending": "Absteigend sortieren",
+    "searchResults": "{{count}} Ergebnis(se) gefunden",
+    "pageNavigation": "Seitennavigation",
+    "currentPage": "Aktuelle Seite",
+    "goToPage": "Zu Seite {{page}} gehen",
+    "previousPage": "Vorherige Seite",
+    "nextPage": "Nächste Seite",
+    "itemsPerPage": "Elemente pro Seite"
+  },
+  "errors": {
+    "required": "Dieses Feld ist erforderlich",
+    "invalidEmail": "Ungültige E-Mail-Adresse",
+    "invalidUrl": "Ungültige URL",
+    "minLength": "Muss mindestens {{min}} Zeichen enthalten",
+    "maxLength": "Darf nicht mehr als {{max}} Zeichen enthalten",
+    "invalidFormat": "Ungültiges Format",
+    "fileRequired": "Eine Datei ist erforderlich",
+    "fileTooLarge": "Datei ist zu groß (max {{max}}MB)",
+    "invalidFileType": "Dateityp wird nicht unterstützt",
+    "uploadFailed": "Datei-Upload fehlgeschlagen",
+    "networkError": "Netzwerkfehler. Bitte versuchen Sie es erneut.",
+    "serverError": "Serverfehler. Bitte versuchen Sie es später erneut.",
+    "validationFailed": "Validierung fehlgeschlagen. Bitte überprüfen Sie Ihre Eingaben.",
+    "sessionExpired": "Sitzung abgelaufen. Bitte melden Sie sich erneut an."
+  },
+  "formatting": {
+    "currency": "{{amount}} €",
+    "percentage": "{{value}} %",
+    "fileSize": "{{size}} {{unit}}",
+    "date": {
+      "short": "{{day}}.{{month}}.{{year}}",
+      "long": "{{day}}. {{month}} {{year}}",
+      "withTime": "{{day}}.{{month}}.{{year}} um {{time}}"
+    },
+    "time": {
+      "short": "{{hour}}:{{minute}}",
+      "long": "{{hour}}:{{minute}}:{{second}}"
+    }
+  }
+}

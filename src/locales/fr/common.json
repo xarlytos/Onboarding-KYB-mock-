@@ -1,0 +1,209 @@
+{
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "submit": "Soumettre",
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "warning": "Avertissement",
+    "next": "Suivant",
+    "back": "Retour",
+    "continue": "Continuer",
+    "autoSaving": "Sauvegarde automatique...",
+    "savedAt": "Sauvegardé à {{time}}",
+    "saving": "Enregistrement...",
+    "saved": "Enregistré !",
+    "saveFailed": "Échec de l'enregistrement",
+    "saveAndContinueLater": "Enregistrer et continuer plus tard",
+    "continueApplication": "Continuer la demande",
+    "startFresh": "Recommencer",
+    "resumeSession": "Reprendre là où vous vous êtes arrêté",
+    "sessionPausedAt": "Vous avez suspendu votre demande le {{date}} à {{time}}",
+    "resumeDescription": "Votre progression a été sauvegardée. Vous pouvez continuer là où vous vous êtes arrêté ou commencer une nouvelle demande.",
+    "close": "Fermer",
+    "open": "Ouvrir",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "remove": "Retirer",
+    "add": "Ajouter",
+    "upload": "Télécharger",
+    "download": "Télécharger",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "clear": "Effacer",
+    "reset": "Réinitialiser",
+    "confirm": "Confirmer",
+    "yes": "Oui",
+    "no": "Non",
+    "optional": "Optionnel",
+    "required": "Requis",
+    "select": "Sélectionner",
+    "selectAll": "Tout sélectionner",
+    "unselectAll": "Tout désélectionner"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "dashboard": "Tableau de bord",
+    "settings": "Paramètres",
+    "help": "Aide",
+    "profile": "Profil",
+    "logout": "Déconnexion",
+    "menu": "Menu"
+  },
+  "kyb": {
+    "title": "Vérification d'entreprise (KYB)",
+    "description": "Processus de vérification Know Your Business",
+    "company": {
+      "title": "Informations sur l'entreprise",
+      "description": "Fournissez les détails de base de votre entreprise",
+      "name": "Nom de l'entreprise",
+      "taxId": "Numéro d'identification fiscale",
+      "country": "Pays",
+      "address": "Adresse",
+      "industry": "Secteur d'activité",
+      "foundedYear": "Année de création",
+      "employees": "Nombre d'employés",
+      "website": "Site web"
+    },
+    "representatives": {
+      "title": "Représentants de l'entreprise",
+      "description": "Ajoutez les personnes autorisées et les informations de propriété",
+      "fullName": "Nom complet",
+      "idType": "Type de pièce d'identité",
+      "idNumber": "Numéro de pièce d'identité",
+      "role": "Rôle",
+      "ownership": "Pourcentage de propriété",
+      "add": "Ajouter un représentant",
+      "remove": "Retirer le représentant"
+    },
+    "documents": {
+      "title": "Documents",
+      "description": "Téléchargez les documents requis pour la vérification",
+      "upload": "Télécharger un document",
+      "types": {
+        "incorporation": "Certificat d'incorporation",
+        "taxCertificate": "Certificat fiscal",
+        "bankStatement": "Relevé bancaire",
+        "proofOfAddress": "Justificatif de domicile",
+        "authorisation": "Lettre d'autorisation",
+        "other": "Autre"
+      },
+      "noDocuments": "Aucun document téléchargé",
+      "processing": "Traitement en cours...",
+      "verified": "Vérifié",
+      "failed": "Échec de la vérification"
+    },
+    "status": {
+      "draft": "Brouillon",
+      "submitted": "Soumis",
+      "underReview": "En cours d'examen",
+      "approved": "Approuvé",
+      "rejected": "Rejeté",
+      "moreInfoRequired": "Informations supplémentaires requises"
+    },
+    "steps": {
+      "company": "Entreprise",
+      "representatives": "Représentants",
+      "documents": "Documents",
+      "review": "Révision",
+      "submit": "Soumettre"
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "description": "Recevez des mises à jour sur les changements de statut",
+    "enabled": "Activées",
+    "disabled": "Désactivées",
+    "blocked": "Bloquées",
+    "pending": "En attente",
+    "toggle": "Activer/désactiver les notifications",
+    "blockedMessage": "Les notifications sont bloquées. Activez-les dans les paramètres de votre navigateur pour recevoir les mises à jour de statut.",
+    "enabledFeatures": "Vous recevrez des notifications pour :",
+    "statusUpdates": "Changements de statut de la demande",
+    "documentProcessing": "Résultats du traitement des documents",
+    "autoSave": "Confirmations de sauvegarde automatique"
+  },
+  "onboarding": {
+    "skip": "Passer",
+    "back": "Retour",
+    "next": "Suivant",
+    "getStarted": "Commencer",
+    "welcome": {
+      "title": "Bienvenue dans l'intégration KYB",
+      "subtitle": "Prêt à vérifier votre entreprise ?",
+      "description": "Cet assistant vous guidera dans le processus Know Your Business (KYB). Nous collecterons des informations sur votre entreprise, vos représentants et les documents requis.",
+      "content": "Ce processus de vérification d'entreprise vous aidera à collecter toutes les informations nécessaires de manière structurée."
+    },
+    "process": {
+      "title": "Le processus",
+      "subtitle": "Ce dont vous aurez besoin :",
+      "description": "Comprendre quelles informations vous devrez fournir",
+      "company": "Informations sur l'entreprise",
+      "companyDesc": "Nom de l'entreprise, numéro fiscal, adresse et pays",
+      "representatives": "Représentants",
+      "representativesDesc": "Détails des représentants autorisés de l'entreprise",
+      "documents": "Documents",
+      "documentsDesc": "Enregistrement commercial, documents fiscaux et identification"
+    },
+    "features": {
+      "title": "Fonctionnalités utiles",
+      "subtitle": "Nous avons tout prévu :",
+      "description": "Fonctionnalités pour améliorer votre expérience",
+      "autoSave": "Sauvegarde automatique",
+      "autoSaveDesc": "Votre progression est automatiquement sauvegardée toutes les quelques secondes",
+      "notifications": "Notifications",
+      "notificationsDesc": "Recevez des mises à jour sur le statut de votre demande (optionnel)",
+      "resume": "Reprendre plus tard",
+      "resumeDesc": "Commencez sur un appareil et continuez sur un autre"
+    }
+  },
+  "accessibility": {
+    "skipToMain": "Aller au contenu principal",
+    "skipToNavigation": "Aller à la navigation",
+    "closeModal": "Fermer la boîte de dialogue",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "loading": "Chargement en cours",
+    "sortAscending": "Trier par ordre croissant",
+    "sortDescending": "Trier par ordre décroissant",
+    "searchResults": "{{count}} résultat(s) trouvé(s)",
+    "pageNavigation": "Navigation de page",
+    "currentPage": "Page actuelle",
+    "goToPage": "Aller à la page {{page}}",
+    "previousPage": "Page précédente",
+    "nextPage": "Page suivante",
+    "itemsPerPage": "Éléments par page"
+  },
+  "errors": {
+    "required": "Ce champ est obligatoire",
+    "invalidEmail": "Adresse e-mail invalide",
+    "invalidUrl": "URL invalide",
+    "minLength": "Doit contenir au moins {{min}} caractères",
+    "maxLength": "Ne peut pas dépasser {{max}} caractères",
+    "invalidFormat": "Format invalide",
+    "fileRequired": "Un fichier est requis",
+    "fileTooLarge": "Le fichier est trop volumineux (max {{max}}MB)",
+    "invalidFileType": "Type de fichier non pris en charge",
+    "uploadFailed": "Échec du téléchargement du fichier",
+    "networkError": "Erreur de réseau. Veuillez réessayer.",
+    "serverError": "Erreur du serveur. Veuillez réessayer plus tard.",
+    "validationFailed": "Échec de la validation. Veuillez vérifier vos données.",
+    "sessionExpired": "Session expirée. Veuillez vous reconnecter."
+  },
+  "formatting": {
+    "currency": "€{{amount}}",
+    "percentage": "{{value}}%",
+    "fileSize": "{{size}} {{unit}}",
+    "date": {
+      "short": "{{day}}/{{month}}/{{year}}",
+      "long": "{{day}} {{month}} {{year}}",
+      "withTime": "{{day}}/{{month}}/{{year}} à {{time}}"
+    },
+    "time": {
+      "short": "{{hour}}:{{minute}}",
+      "long": "{{hour}}:{{minute}}:{{second}}"
+    }
+  }
+}

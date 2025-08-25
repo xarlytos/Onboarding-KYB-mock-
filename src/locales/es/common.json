@@ -1,0 +1,150 @@
+{
+  "navigation": {
+    "back": "Atrás",
+    "next": "Siguiente",
+    "submit": "Enviar",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "continue": "Continuar",
+    "finish": "Finalizar"
+  },
+  "auth": {
+    "title": "Acceso al Portal KYB",
+    "subtitle": "Ingresa tu email para comenzar el proceso de verificación",
+    "email": "Email",
+    "emailPlaceholder": "tu@empresa.com",
+    "otp": "Código de Verificación",
+    "otpPlaceholder": "123456",
+    "sendOtp": "Enviar Código",
+    "login": "Iniciar Sesión",
+    "loginError": "Error al iniciar sesión. Inténtalo de nuevo.",
+    "emailRequired": "El email es obligatorio",
+    "emailInvalid": "Email no válido",
+    "otpRequired": "El código de verificación es obligatorio"
+  },
+  "kyb": {
+    "title": "Verificación Empresarial (KYB)",
+    "subtitle": "Complete la información requerida para verificar su empresa",
+    "steps": {
+      "company": "Información de la Empresa",
+      "representatives": "Representantes Legales",
+      "documents": "Documentación"
+    },
+    "company": {
+      "title": "Información de la Empresa",
+      "description": "Proporcione los datos básicos de su empresa",
+      "name": "Razón Social",
+      "namePlaceholder": "Mi Empresa S.L.",
+      "taxId": "CIF/NIF/NIE",
+      "taxIdPlaceholder": "B12345678, 12345678Z o X1234567L",
+      "country": "País",
+      "countryPlaceholder": "Seleccionar país",
+      "address": "Dirección Fiscal",
+      "addressPlaceholder": "Calle, número, código postal, ciudad"
+    },
+    "representatives": {
+      "title": "Representantes Legales",
+      "description": "Agregue los representantes legales de la empresa",
+      "addRepresentative": "Agregar Representante",
+      "fullName": "Nombre Completo",
+      "idType": "Tipo de Documento",
+      "idNumber": "Número de Documento",
+      "role": "Cargo",
+      "ownership": "% Participación",
+      "actions": "Acciones",
+      "remove": "Eliminar",
+      "noRepresentatives": "No se han agregado representantes",
+      "ownershipTotal": "Total de participación: {{total}}%",
+      "ownershipExceeded": "La participación total no puede exceder el 100%"
+    },
+    "documents": {
+      "title": "Documentación Requerida",
+      "description": "Suba los documentos necesarios para la verificación",
+      "dropzone": "Arrastra archivos aquí o haz clic para seleccionar",
+      "supportedFormats": "Formatos soportados: PDF, JPG, PNG (máx. 10MB)",
+      "uploading": "Subiendo...",
+      "processing": "Procesando...",
+      "completed": "Completado",
+      "retry": "Reintentar",
+      "remove": "Eliminar",
+      "fileName": "Nombre del archivo",
+      "fileSize": "Tamaño",
+      "fileHash": "Hash SHA-256",
+      "documentType": "Tipo de Documento",
+      "noDocuments": "No se han subido documentos"
+    },
+    "status": {
+      "title": "Estado de Verificación",
+      "pending": "Verificación en Progreso",
+      "pendingDescription": "Su solicitud está siendo revisada por nuestro equipo",
+      "approved": "Verificación Aprobada",
+      "approvedDescription": "Su empresa ha sido verificada exitosamente",
+      "rejected": "Verificación Rechazada",
+      "rejectedDescription": "Su solicitud no pudo ser aprobada",
+      "needsMoreInfo": "Información Adicional Requerida",
+      "needsMoreInfoDescription": "Necesitamos información adicional para completar la verificación",
+      "estimatedCompletion": "Tiempo estimado de finalización",
+      "timeline": "Cronología",
+      "refreshStatus": "Actualizar Estado",
+      "provideMoreInfo": "Proporcionar Información",
+      "events": {
+        "submitted": "Solicitud enviada",
+        "processing": "Documentos en revisión",
+        "approved": "Verificación completada exitosamente",
+        "rejected": "Verificación no exitosa",
+        "needs_more_info": "Información adicional requerida"
+      }
+    },
+    "result": {
+      "title": "Resultado de Verificación",
+      "approved": {
+        "title": "¡Verificación Exitosa!",
+        "description": "Su empresa ha sido verificada y puede proceder con los siguientes pasos."
+      },
+      "rejected": {
+        "title": "Verificación No Exitosa",
+        "description": "Lamentablemente, no pudimos verificar su empresa en este momento."
+      },
+      "needsMoreInfo": {
+        "title": "Información Adicional Requerida",
+        "description": "Necesitamos información adicional para completar la verificación."
+      },
+      "actions": {
+        "print": "Imprimir Comprobante",
+        "download": "Descargar Comprobante",
+        "restart": "Iniciar Nueva Verificación",
+        "backToStatus": "Ver Estado"
+      }
+    }
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "warning": "Advertencia",
+    "info": "Información",
+    "required": "Requerido",
+    "optional": "Opcional",
+    "yes": "Sí",
+    "no": "No",
+    "confirm": "Confirmar",
+    "discard": "Descartar",
+    "savedAt": "Guardado a las {{time}}",
+    "autoSaving": "Guardando automáticamente...",
+    "unsavedChanges": "Tienes cambios sin guardar. ¿Estás seguro de que quieres salir?",
+    "fileUpload": {
+      "dragAndDrop": "Arrastra archivos aquí",
+      "clickToSelect": "o haz clic para seleccionar",
+      "invalidFileType": "Tipo de archivo no válido",
+      "fileTooLarge": "Archivo demasiado grande",
+      "uploadFailed": "Error al subir el archivo",
+      "uploadSuccess": "Archivo subido exitosamente"
+    }
+  },
+  "theme": {
+    "toggleTheme": "Cambiar tema",
+    "lightMode": "Modo claro",
+    "darkMode": "Modo oscuro"
+  }
+}

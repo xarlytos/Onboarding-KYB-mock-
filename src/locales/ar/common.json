@@ -1,0 +1,209 @@
+{
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "submit": "إرسال",
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجح",
+    "warning": "تحذير",
+    "next": "التالي",
+    "back": "رجوع",
+    "continue": "متابعة",
+    "autoSaving": "حفظ تلقائي...",
+    "savedAt": "تم الحفظ في {{time}}",
+    "saving": "جاري الحفظ...",
+    "saved": "تم الحفظ!",
+    "saveFailed": "فشل الحفظ",
+    "saveAndContinueLater": "حفظ والمتابعة لاحقًا",
+    "continueApplication": "متابعة الطلب",
+    "startFresh": "البدء من جديد",
+    "resumeSession": "استكمال من حيث توقفت",
+    "sessionPausedAt": "لقد أوقفت طلبك مؤقتًا في {{date}} الساعة {{time}}",
+    "resumeDescription": "تم حفظ تقدمك. يمكنك المتابعة من حيث توقفت أو بدء طلب جديد.",
+    "close": "إغلاق",
+    "open": "فتح",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "remove": "إزالة",
+    "add": "إضافة",
+    "upload": "رفع",
+    "download": "تحميل",
+    "search": "بحث",
+    "filter": "تصفية",
+    "sort": "ترتيب",
+    "clear": "مسح",
+    "reset": "إعادة تعيين",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "optional": "اختياري",
+    "required": "مطلوب",
+    "select": "اختيار",
+    "selectAll": "تحديد الكل",
+    "unselectAll": "إلغاء تحديد الكل"
+  },
+  "navigation": {
+    "home": "الرئيسية",
+    "dashboard": "لوحة التحكم",
+    "settings": "الإعدادات",
+    "help": "المساعدة",
+    "profile": "الملف الشخصي",
+    "logout": "تسجيل الخروج",
+    "menu": "القائمة"
+  },
+  "kyb": {
+    "title": "التحقق من الأعمال (KYB)",
+    "description": "عملية التحقق من اعرف عملك",
+    "company": {
+      "title": "معلومات الشركة",
+      "description": "قدم التفاصيل الأساسية لشركتك",
+      "name": "اسم الشركة",
+      "taxId": "الرقم الضريبي",
+      "country": "البلد",
+      "address": "العنوان",
+      "industry": "القطاع",
+      "foundedYear": "سنة التأسيس",
+      "employees": "عدد الموظفين",
+      "website": "الموقع الإلكتروني"
+    },
+    "representatives": {
+      "title": "ممثلو الشركة",
+      "description": "أضف الأشخاص المخولين ومعلومات الملكية",
+      "fullName": "الاسم الكامل",
+      "idType": "نوع الهوية",
+      "idNumber": "رقم الهوية",
+      "role": "الدور",
+      "ownership": "نسبة الملكية",
+      "add": "إضافة ممثل",
+      "remove": "إزالة ممثل"
+    },
+    "documents": {
+      "title": "المستندات",
+      "description": "ارفع المستندات المطلوبة للتحقق",
+      "upload": "رفع مستند",
+      "types": {
+        "incorporation": "شهادة التأسيس",
+        "taxCertificate": "الشهادة الضريبية",
+        "bankStatement": "كشف حساب بنكي",
+        "proofOfAddress": "إثبات العنوان",
+        "authorisation": "خطاب تفويض",
+        "other": "أخرى"
+      },
+      "noDocuments": "لم يتم رفع مستندات",
+      "processing": "جاري المعالجة...",
+      "verified": "تم التحقق",
+      "failed": "فشل التحقق"
+    },
+    "status": {
+      "draft": "مسودة",
+      "submitted": "مُرسل",
+      "underReview": "قيد المراجعة",
+      "approved": "موافق عليه",
+      "rejected": "مرفوض",
+      "moreInfoRequired": "مطلوب معلومات إضافية"
+    },
+    "steps": {
+      "company": "الشركة",
+      "representatives": "الممثلون",
+      "documents": "المستندات",
+      "review": "المراجعة",
+      "submit": "الإرسال"
+    }
+  },
+  "notifications": {
+    "title": "الإشعارات",
+    "description": "احصل على تحديثات حول تغييرات الحالة",
+    "enabled": "مفعلة",
+    "disabled": "معطلة",
+    "blocked": "محظورة",
+    "pending": "في الانتظار",
+    "toggle": "تبديل الإشعارات",
+    "blockedMessage": "الإشعارات محظورة. فعلها في إعدادات المتصفح لتلقي تحديثات الحالة.",
+    "enabledFeatures": "ستتلقى إشعارات لـ:",
+    "statusUpdates": "تغييرات حالة الطلب",
+    "documentProcessing": "نتائج معالجة المستندات",
+    "autoSave": "تأكيدات الحفظ التلقائي"
+  },
+  "onboarding": {
+    "skip": "تخطي",
+    "back": "رجوع",
+    "next": "التالي",
+    "getStarted": "البدء",
+    "welcome": {
+      "title": "مرحبًا بك في إعداد KYB",
+      "subtitle": "جاهز للتحقق من عملك؟",
+      "description": "سيرشدك هذا المعالج خلال عملية اعرف عملك (KYB). سنجمع معلومات حول شركتك والممثلين والمستندات المطلوبة.",
+      "content": "ستساعدك عملية التحقق من الأعمال هذه في جمع جميع المعلومات اللازمة بطريقة منظمة."
+    },
+    "process": {
+      "title": "العملية",
+      "subtitle": "ما ستحتاجه:",
+      "description": "فهم المعلومات التي ستحتاج إلى تقديمها",
+      "company": "معلومات الشركة",
+      "companyDesc": "اسم الشركة والرقم الضريبي والعنوان والبلد",
+      "representatives": "الممثلون",
+      "representativesDesc": "تفاصيل ممثلي الشركة المخولين",
+      "documents": "المستندات",
+      "documentsDesc": "السجل التجاري والمستندات الضريبية والهوية"
+    },
+    "features": {
+      "title": "ميزات مفيدة",
+      "subtitle": "لقد غطينا كل شيء:",
+      "description": "ميزات لتحسين تجربتك",
+      "autoSave": "الحفظ التلقائي",
+      "autoSaveDesc": "يتم حفظ تقدمك تلقائيًا كل بضع ثوان",
+      "notifications": "الإشعارات",
+      "notificationsDesc": "احصل على تحديثات حول حالة طلبك (اختياري)",
+      "resume": "استكمال لاحقًا",
+      "resumeDesc": "ابدأ على جهاز واستكمل على آخر"
+    }
+  },
+  "accessibility": {
+    "skipToMain": "انتقل إلى المحتوى الرئيسي",
+    "skipToNavigation": "انتقل إلى التنقل",
+    "closeModal": "إغلاق مربع الحوار",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "loading": "جاري التحميل",
+    "sortAscending": "ترتيب تصاعدي",
+    "sortDescending": "ترتيب تنازلي",
+    "searchResults": "تم العثور على {{count}} نتيجة/نتائج",
+    "pageNavigation": "تنقل الصفحة",
+    "currentPage": "الصفحة الحالية",
+    "goToPage": "انتقل إلى الصفحة {{page}}",
+    "previousPage": "الصفحة السابقة",
+    "nextPage": "الصفحة التالية",
+    "itemsPerPage": "عناصر لكل صفحة"
+  },
+  "errors": {
+    "required": "هذا الحقل مطلوب",
+    "invalidEmail": "عنوان بريد إلكتروني غير صحيح",
+    "invalidUrl": "رابط غير صحيح",
+    "minLength": "يجب أن يحتوي على {{min}} حرف على الأقل",
+    "maxLength": "لا يمكن أن يتجاوز {{max}} حرف",
+    "invalidFormat": "تنسيق غير صحيح",
+    "fileRequired": "ملف مطلوب",
+    "fileTooLarge": "الملف كبير جدًا (الحد الأقصى {{max}} ميجابايت)",
+    "invalidFileType": "نوع ملف غير مدعوم",
+    "uploadFailed": "فشل رفع الملف",
+    "networkError": "خطأ في الشبكة. يرجى المحاولة مرة أخرى.",
+    "serverError": "خطأ في الخادم. يرجى المحاولة لاحقًا.",
+    "validationFailed": "فشل التحقق. يرجى مراجعة بياناتك.",
+    "sessionExpired": "انتهت الجلسة. يرجى تسجيل الدخول مرة أخرى."
+  },
+  "formatting": {
+    "currency": "{{amount}} ر.س",
+    "percentage": "%{{value}}",
+    "fileSize": "{{size}} {{unit}}",
+    "date": {
+      "short": "{{day}}/{{month}}/{{year}}",
+      "long": "{{day}} {{month}} {{year}}",
+      "withTime": "{{day}}/{{month}}/{{year}} في {{time}}"
+    },
+    "time": {
+      "short": "{{hour}}:{{minute}}",
+      "long": "{{hour}}:{{minute}}:{{second}}"
+    }
+  }
+}
